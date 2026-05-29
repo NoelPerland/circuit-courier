@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Circuit Courier</title>
+    <meta
+      name="description"
+      content="A premium Flash-inspired neon delivery arcade game."
+    />
+  </head>
+  <body>
+    <div id="app">
+      <div id="game"></div>
+      <div class="scanlines" aria-hidden="true"></div>
+      <section id="hud" class="hud" aria-label="Game HUD">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <strong id="map-title">Circuit Courier</strong>
+            <span id="map-subtitle">Neon Rush Dispatch</span>
+          </div>
+        </div>
+        <div class="hud-metrics">
+          <div>
+            <span>Score</span>
+            <strong id="score">000000</strong>
+          </div>
+          <div>
+            <span>Combo</span>
+            <strong id="combo">x1</strong>
+          </div>
+          <div>
+            <span>Best</span>
+            <strong id="best">000000</strong>
+          </div>
+          <div>
+            <span>Dash</span>
+            <strong id="dash">READY</strong>
+          </div>
+          <div>
+            <span>Heat</span>
+            <strong id="heat">L1</strong>
+          </div>
+        </div>
+        <div class="hud-bottom">
+          <div id="lives" class="lives" aria-label="Lives"></div>
+          <div class="combo-bar" aria-hidden="true">
+            <span id="combo-bar"></span>
+          </div>
+          <div class="contract-chip">
+            <span>Style</span>
+            <strong id="style">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="panel">
+        <div class="panel-inner">
+          <p id="menu-eyebrow" class="eyebrow">Premium Flash Arcade</p>
+          <h1 id="menu-title">Circuit Courier</h1>
+          <p id="menu-lead" class="lead">
+            Chain neon deliveries, dash through danger, and keep your combo
+            alive while sentry drones and rival couriers flood the grid.
+          </p>
+          <div class="controls">
+            <span>Move: WASD / Arrows</span>
+            <span>Dash attack: Space / Shift</span>
+            <span>Pause: P</span>
+          </div>
+          <div class="map-select" aria-label="Map selection">
+            <button class="map-button active" type="button" data-map="fire">Fire Map</button>
+            <button class="map-button" type="button" data-map="bee">Bee Map</button>
+            <button class="map-button" type="button" data-map="future">Future Map</button>
+          </div>
+          <button id="start-button" type="button">Start Run</button>
+        </div>
+      </section>
+
+      <section id="gameover" class="panel hidden">
+        <div class="panel-inner compact">
+          <p class="eyebrow">Dispatch Failed</p>
+          <h2 id="rank-title">Bronze Circuit</h2>
+          <p id="run-summary" class="lead"></p>
+          <div id="medals" class="medals" aria-label="Run medals"></div>
+          <button id="restart-button" type="button">Retry</button>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
